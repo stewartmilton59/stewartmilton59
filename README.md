@@ -8,6 +8,7 @@ Based in Tanzania, I architect scalable **Python** and **Django** applicationsâ€
 ---
 
 ### ðŸš€ What I Build
+* **Websites:** For personal and Businesses branding.
 * **Pharmacy & Healthcare Systems:** End-to-end dispensing, batch/expiry inventory tracking, POS checkout, and patient care workflows.
 * **Enterprise & ERP Platforms:** Connected operational tools, automated reporting, and custom web applications designed around real-world business logic.
 * **System Integrations:** RESTful APIs, barcode/hardware integrations, and cloud-ready database architectures.
