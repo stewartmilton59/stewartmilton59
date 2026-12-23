@@ -1,6 +1,6 @@
 # Hi, I'm Stewart Milton
 
-**Software Engineer & Founder at [Syntax Flow Systems](https://about.syntexflow.fyi)**  
+**Software Developer & Founder at [Syntax Flow Systems](https://about.syntexflow.fyi)**  
 Building high-performing websites and reliable software systems that power pharmacies, hospitals, and modern businesses.
 
 Based in Tanzania, I architect scalable **Python** and **Django** applications—ranging from high-converting websites to complex operational software. Through **Syntax** **Flow** **Systems**, I partner with **pharmacies**, **hospitals**, and **businesses** **across** **industries** to streamline daily workflows, automate inventory and billing, and build a strong digital presence.
